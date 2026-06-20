@@ -1,0 +1,60 @@
+========================================
+  PROMET — Tom markazi | Sayt + Admin panel
+========================================
+
+Bu papkada saytingiz va boshqaruv paneli bor. PHP'da yozilgan,
+shuning uchun oddiy PHP hosting (cPanel/Apache) yetarli.
+Hech qanday dasturlash bilim talab qilinmaydi.
+
+
+1) HOSTINGGA YUKLASH
+--------------------------------------------------
+- PHP qo'llab-quvvatlaydigan hosting oling (deyarli barcha hostinglar mos keladi).
+- cPanel > File Manager (yoki FTP, masalan FileZilla) orqali shu papka
+  ichidagi BARCHA fayllarni saytingiz "public_html" papkasiga yuklang.
+- Saytingizni oching: https://sizning-domeningiz.uz
+  (index.php avtomatik ochiladi).
+
+
+2) ADMIN PANELGA KIRISH
+--------------------------------------------------
+- Manzil:  https://sizning-domeningiz.uz/admin/
+- Standart parol:  promet123
+
+  >>> DARHOL O'ZGARTIRING:  Admin > Sozlamalar > "Parolni o'zgartirish"
+
+
+3) SO'ROVLAR (LEADLAR) QAYERGA KELADI?
+--------------------------------------------------
+- Har bir to'ldirilgan forma avtomatik saqlanadi:
+    Admin > So'rovlar  bo'limida ko'rinadi (telefon, ism, viloyat, izoh).
+- Istasangiz "Excel/CSV" tugmasi bilan yuklab olasiz.
+- TELEGRAM'GA bildirishnoma (tavsiya etiladi):
+    Admin > Sozlamalar > "Telegram bildirishnoma" — bot token va Chat ID kiriting.
+    Shundan keyin har bir so'rov darhol Telegram'ingizga keladi.
+
+
+4) SAYT MATNINI O'ZGARTIRISH
+--------------------------------------------------
+- Admin > "Sayt matni" bo'limida:
+  telefon, sarlavhalar, xizmatlar, "nega biz", galereya rasmlari va h.k.
+  o'zgartirib "Saqlash" bossangiz — darhol saytda ko'rinadi.
+- Galereyaga o'z ish foto'laringizni yuklashingiz mumkin.
+
+
+5) FACEBOOK PIXEL
+--------------------------------------------------
+- Admin > Sozlamalar > "Facebook Pixel" — Pixel ID raqamingizni kiriting.
+- Avtomatik ulanadi:
+    PageView  — sayt ochilganda
+    Lead      — forma yuborilganda
+    Contact   — telefon/tugma bosilganda
+
+
+6) MUHIM
+--------------------------------------------------
+- "data" papkasini o'chirmang — barcha so'rovlar va sozlamalar shu yerda saqlanadi.
+- Vaqti-vaqti bilan "data" papkasidan nusxa (backup) olib turing.
+- Saytni HTTPS (qulf belgisi) bilan ishlating.
+
+Savol bo'lsa — yana yozing, sozlab beramiz.
